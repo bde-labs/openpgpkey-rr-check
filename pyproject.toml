@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openpgpkey-rr-check"
+version = "0.1.0"
+description = "Check one saved OPENPGPKEY line for a single base64 key and its padding."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "openpgpkey", "rfc7929", "base64", "rdata", "pgp", "padding", "checker"]
+
+[project.scripts]
+openpgpkey-rr-check = "openpgpkey_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/openpgpkey-rr-check"
+Issues = "https://github.com/bde-labs/openpgpkey-rr-check/issues"
+
+[tool.setuptools]
+packages = ["openpgpkey_rr_check"]
